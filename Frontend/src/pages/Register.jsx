@@ -4,8 +4,8 @@ import { Mail, Lock, User, Eye, EyeOff, ArrowRight, Sparkles } from "lucide-reac
 import { Link, useNavigate } from "react-router-dom";
 import axios from "axios";
 import { toast } from "react-hot-toast"; // ✅ for notifications
+import { API_URL } from "../utils/api";
 
-const API_URL = import.meta.env.VITE_API_URL; // ✅ from .env
 
 export default function Register({ title = "Create an account", subtitle = "Join us today" }) {
   const [name, setName] = useState("");

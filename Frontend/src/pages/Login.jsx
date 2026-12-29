@@ -4,8 +4,8 @@ import { Mail, Lock, Eye, EyeOff, ArrowRight, Sparkles } from "lucide-react";
 import { Link, useNavigate } from "react-router-dom";
 import axios from "axios";
 import { toast } from "react-hot-toast";
+import { API_URL } from "../utils/api";
 
-const API_URL = import.meta.env.VITE_API_URL; // ✅ make sure you set this in .env
 
 export default function Login({ title = "Welcome back", subtitle = "Sign in to continue" }) {
   const [email, setEmail] = useState("");

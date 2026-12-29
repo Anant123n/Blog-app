@@ -57,6 +57,11 @@ export default function AddBlog() {
       navigate("/getBlogs");
     }
   } catch (error) {
+    if (error?.response?.status === 401) {
+      localStorage.removeItem("token");
+      navigate("/");
+      return;
+    }
     console.error("Error adding/updating blog:", error);
   }
 }

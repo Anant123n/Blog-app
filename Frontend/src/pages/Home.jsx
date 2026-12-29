@@ -30,6 +30,11 @@ const Home = () => {
       setBlogList([]);
     }
   } catch (error) {
+    if (error?.response?.status === 401) {
+      localStorage.removeItem("token");
+      navigate("/");
+      return;
+    }
     console.error("Error fetching blogs:", error);
     setBlogList([]);
   } finally {
