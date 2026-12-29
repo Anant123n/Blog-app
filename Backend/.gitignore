@@ -8,3 +8,6 @@ build/
 # env files
 .env
 .env.*
+
+# Go build binary
+/backend
